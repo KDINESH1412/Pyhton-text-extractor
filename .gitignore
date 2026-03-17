@@ -1,0 +1,11 @@
+# Ignore the folders containing actual data
+inputs/
+outputs/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+.venv/
